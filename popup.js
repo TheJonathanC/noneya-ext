@@ -17,7 +17,11 @@ document.addEventListener('DOMContentLoaded', () => {
           const selected = dropdown.value;
           const foundCrypto = data.find(item => item.name === selected);
           if (foundCrypto) {
-            priceDiv.textContent = `${foundCrypto.name}: $${foundCrypto.current_price}`;
+            const formattedPrice = foundCrypto.current_price.toLocaleString('en-US', {
+              minimumFractionDigits: 2,
+              maximumFractionDigits: 2
+            });
+            priceDiv.textContent = `${foundCrypto.name}: $${formattedPrice}`;
           }
         });
       })
