@@ -1,7 +1,3 @@
-document.getElementById('clickMe').addEventListener('click', () => {
-  alert('Button clicked!');
-});
-
 document.addEventListener('DOMContentLoaded', () => {
   // Crypto dropdown functionality
   const dropdown = document.getElementById('cryptoDropdown');
