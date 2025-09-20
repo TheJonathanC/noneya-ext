@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const dropdown = document.getElementById('cryptoDropdown');
   const priceDiv = document.getElementById('cryptoPrice');
   if (dropdown && priceDiv) {
-    fetch('https://api.example.com/crypto-prices')
+    fetch('https://api.coingecko.com/api/v3/coins/markets?vs_currency=inr&order=market_cap_desc&per_page=100&page=1&sparkline=false')
       .then(response => response.json())
       .then(data => {
         // Updated: data is an array of objects with 'name' and 'current_price'
