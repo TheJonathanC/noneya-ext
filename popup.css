@@ -1,0 +1,19 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  padding: 0;
+  background-color: #f9f9f9;
+  width: 400px;  /* fixed width added */
+  height: 400px; /* fixed height added */
+}
+
+h1 {
+  font-size: 2em;  /* increased from 1.5em */
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 1.2em;  /* increased from 1em */
+  cursor: pointer;
+}
